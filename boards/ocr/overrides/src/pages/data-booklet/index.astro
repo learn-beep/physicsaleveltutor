@@ -1,4 +1,5 @@
 ---
+import Icon from '../../components/Icon.astro';
 import Base from '../../layouts/Base.astro';
 import { OCR_MATERIALS } from '../../lib/data';
 // From OCR's "Data, Formulae and Relationships Booklet" for Physics A (H156/H556). Retyped by the site; being checked by our tutor.
@@ -29,12 +30,12 @@ const learn = [
   <h1>The OCR data booklet: what is given, and what to learn</h1>
   <p>Every OCR A-level and AS Physics A paper comes with the <strong>Data, Formulae and Relationships Booklet</strong>: physical constants, conversion factors, a page of maths and the equations for Modules 2 to 6, module by module. The same booklet is used for the AS and the A level. The past-paper questions on this site do not include it, so have a copy beside you when you practise.</p>
   <p><a class="btn" href={OCR_MATERIALS} rel="noopener">Get the booklet from OCR</a></p>
-  <h2>What the booklet gives you</h2>
+  <h2 class="h-ico"><Icon name="sigma" />What the booklet gives you</h2>
   {sheet.map(([h, items]) => <><h3>{h}</h3><ul>{items.map((x) => <li>{x}</li>)}</ul></>)}
-  <h2>Not in the booklet: learn these</h2>
+  <h2 class="h-ico"><Icon name="lightbulb" />Not in the booklet: learn these</h2>
   <div class="table-wrap"><table><thead><tr><th>Area</th><th>What to know</th></tr></thead><tbody>{learn.map(([a, b]) => <tr><td>{a}</td><td>{b}</td></tr>)}</tbody></table></div>
   <p class="muted">Both lists were retyped by the site from OCR's booklet and specification and are being checked by our tutor. If something here differs from the booklet in front of you, the booklet is right: please <a href="/report/">tell us</a>.</p>
-  <h2>Using it in the exam</h2>
+  <h2 class="h-ico"><Icon name="lightbulb" />Using it in the exam</h2>
   <ul>
     <li>Find the equation, write it down, then substitute. The substitution usually earns a method mark (C1) even if the arithmetic goes wrong.</li>
     <li>Note the symbols: x is used for extension, displacement and fringe spacing; E for energy, the Young modulus and electric field strength; ℰ for e.m.f.</li>

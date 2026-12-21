@@ -9,14 +9,14 @@ const byTopic = allTopics.map((t) => [t, lor.filter((q) => q.topics.includes(t.s
 <Base title="Every AQA A-level Physics six-mark extended response question, by topic, with a timed tool" description="All the six-mark extended response questions set on AQA Physics since 2016, grouped by topic, with a timed practice tool that reveals the mark scheme's levels and indicative content." context="six-mark-questions" leadLine="Stuck at Level 2 on the six-markers? Message us.">
   <h1>Six-mark extended response questions</h1>
   <p>{lor.length} six-mark questions marked by level, grouped by topic. Each Paper 3B option paper has one; AS Paper 1 usually has one; A-level Papers 1 and 2 set them less often. Pick one to answer under timed conditions (about eight minutes), then open the mark scheme with its levels and indicative content and decide your level.</p>
-  <h2>How they are marked</h2>
+  <h2 class="h-ico"><Icon name="check" />How they are marked</h2>
   <div class="table-wrap"><table><thead><tr><th>Level</th><th>Marks</th><th>What it takes</th></tr></thead><tbody>
     <tr><td>Level 3</td><td>5–6</td><td>All the parts of the question are covered with correct physics, in a coherent and logical answer with linked reasoning.</td></tr>
     <tr><td>Level 2</td><td>3–4</td><td>Most parts are covered with some correct physics, but one part is missing or weak, or the reasoning is only partly linked.</td></tr>
     <tr><td>Level 1</td><td>1–2</td><td>Some relevant physics on one part, with little structure.</td></tr>
   </tbody></table></div>
   <p class="muted">The examiner decides the level from the physics and how well it is linked, then the higher or lower mark in that level. Most questions have two or three strands (for example: describe the method, explain the physics, say how to analyse the results): cover every strand. Summary written by the site from AQA's mark schemes; being checked by our tutor.</p>
-  <h2>Timed practice</h2>
+  <h2 class="h-ico"><Icon name="timer" />Timed practice</h2>
   <div class="panel">
     <div class="chips" id="topic-chips">{byTopic.map(([t]) => <button class="chip" type="button" data-topic={t.slug} aria-pressed="false">{t.name.split(':')[0]}</button>)}</div>
     <div class="chips" data-group="level"><button class="chip" type="button" data-v="" aria-pressed="true">Either</button><button class="chip" type="button" data-v="A level">A level</button><button class="chip" type="button" data-v="AS">AS</button></div>
@@ -26,7 +26,7 @@ const byTopic = allTopics.map((t) => [t, lor.filter((q) => q.topics.includes(t.s
     <div class="playbar"><span id="which"></span><span class="timer" id="timer">8:00</span><button class="btn" type="button" id="starttimer"><Icon name="timer" />Start the clock</button></div>
     <div id="card"></div>
   </div>
-  <h2>All the questions by topic</h2>
+  <h2 class="h-ico"><Icon name="pen" />All the questions by topic</h2>
   {byTopic.map(([t, qs]) => <><h3><a href={`/questions/${t.slug}/`}>{t.name}</a> <span class="muted">({qs.length})</span></h3>
     <div class="table-wrap"><table><thead><tr><th>Series</th><th>Paper</th><th>What it asks</th></tr></thead>
     <tbody>{qs.map((q) => <tr><td>{q.series}</td><td>{q.level === 'AS' ? 'AS ' : ''}{q.paper} Q{q.question}</td><td><a href={`/questions/${t.slug}/#${q.id}`}>{title(q)}</a></td></tr>)}</tbody></table></div></>)}

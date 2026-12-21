@@ -6,13 +6,13 @@ import Icon from '../../components/Icon.astro';
   <h1>Mini-mock builder</h1>
   <p>Assembles a paper from real AQA questions in the shape of the exam. A-level Papers 1 and 2 are 60 marks of structured questions (Section A) and 25 multiple-choice questions (Section B), in 2 hours. Paper 3 is 45 marks of practical skills and data analysis (Section A) and 35 marks on your option (Section B), in 2 hours. AS Paper 1 is 70 marks of structured questions; AS Paper 2 is 40 marks of structured questions and 30 multiple-choice questions, each in 1 hour 30 minutes. Structured questions are kept whole, so every part has the information it needs. Have the data and formulae booklet beside you.</p>
   <div class="panel" id="setup">
-    <h3>Paper</h3>
+    <h3 class="h-ico"><Icon name="file" />Paper</h3>
     <div class="chips" data-group="paper"><button class="chip" type="button" data-v="Paper 1" aria-pressed="true">Paper 1 (3.1 to 3.6.1)</button><button class="chip" type="button" data-v="Paper 2">Paper 2 (3.6.2 to 3.8)</button><button class="chip" type="button" data-v="Paper 3">Paper 3 (practical and option)</button></div>
-    <h3>Level</h3>
+    <h3 class="h-ico"><Icon name="layers" />Level</h3>
     <div class="chips" data-group="level"><button class="chip" type="button" data-v="A level" aria-pressed="true">A level</button><button class="chip" type="button" data-v="AS">AS</button></div>
-    <h3>Option (Paper 3 only)</h3>
+    <h3 class="h-ico"><Icon name="layers" />Option (Paper 3 only)</h3>
     <div class="chips" data-group="opt"><button class="chip" type="button" data-v="Astrophysics" aria-pressed="true">Astrophysics</button><button class="chip" type="button" data-v="Medical physics">Medical physics</button><button class="chip" type="button" data-v="Engineering physics">Engineering physics</button><button class="chip" type="button" data-v="Turning points">Turning points</button><button class="chip" type="button" data-v="Electronics">Electronics</button></div>
-    <h3>Length</h3>
+    <h3 class="h-ico"><Icon name="timer" />Length</h3>
     <div class="chips" data-group="part"><button class="chip" type="button" data-v="A" aria-pressed="true">Multiple choice only</button><button class="chip" type="button" data-v="B">Structured questions, about 40 marks</button><button class="chip" type="button" data-v="full">Full paper</button></div>
     <p class="muted" id="shape"></p>
     <div><button class="btn btn-accent" type="button" id="build">Build my mock</button></div>

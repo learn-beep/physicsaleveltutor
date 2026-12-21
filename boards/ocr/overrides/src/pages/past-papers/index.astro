@@ -1,4 +1,5 @@
 ---
+import Icon from '../../components/Icon.astro';
 import Base from '../../layouts/Base.astro';
 import { allPapers, OCR_MATERIALS } from '../../lib/data';
 const seriesList = [...new Set(allPapers.map((p) => p.series))];
@@ -8,12 +9,12 @@ const cell = (series, spec, code) => allPapers.find((p) => p.series === series &
   <h1>OCR A-level Physics A past papers</h1>
   <p>Every H556 and H156 series since 2016, all from OCR's own downloads. Each paper page lists every question with its topic, marks and type, and shows the questions with their mark schemes and examiner's comments.</p>
   <p><a class="btn" href={OCR_MATERIALS} rel="noopener">OCR's past papers and mark schemes</a></p>
-  <h2>A level (H556)</h2>
+  <h2 class="h-ico"><Icon name="file" />A level (H556)</h2>
   <div class="table-wrap"><table>
     <thead><tr><th>Series</th><th>Paper 1 Modelling physics</th><th>Paper 2 Exploring physics</th><th>Paper 3 Unified physics</th></tr></thead>
     <tbody>{seriesList.filter((s) => allPapers.some((p) => p.series === s && p.spec === 'H556')).map((s) => <tr><td>{s}</td>{['1', '2', '3'].map((n) => { const p = cell(s, 'H556', n); return <td>{p ? <a href={`/past-papers/${p.slug}/`}>{p.paper}</a> : '—'}</td>; })}</tr>)}</tbody>
   </table></div>
-  <h2 id="as">AS (H156)</h2>
+  <h2 id="as" class="h-ico"><Icon name="file" />AS (H156)</h2>
   <div class="table-wrap"><table>
     <thead><tr><th>Series</th><th>Paper 1 Breadth in physics</th><th>Paper 2 Depth in physics</th></tr></thead>
     <tbody>{seriesList.filter((s) => allPapers.some((p) => p.series === s && p.spec === 'H156')).map((s) => <tr><td>{s}</td>{['1', '2'].map((n) => { const p = cell(s, 'H156', n); return <td>{p ? <a href={`/past-papers/${p.slug}/`}>{p.paper}</a> : '—'}</td>; })}</tr>)}</tbody>

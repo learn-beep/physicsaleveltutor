@@ -1,4 +1,5 @@
 ---
+import Icon from '../../components/Icon.astro';
 import Base from '../../layouts/Base.astro';
 import { OCR_MATERIALS } from '../../lib/data';
 // From AQA's "A-level Physics data and formulae" booklet (version 1.5, for exams from June 2017). Retyped by the site; being checked by our tutor.
@@ -34,12 +35,12 @@ const learn = [
   <h1>A-level Physics formula sheet: the AQA data and formulae booklet</h1>
   <p>Every AQA A-level and AS Physics paper comes with the <strong>data and formulae booklet</strong> (version 1.5, used since June 2017). It gives you the constants, the particle physics tables and most of the equations, section by section, including the equations for all five options. The past-paper questions on this site do not include it, so have a copy beside you when you practise.</p>
   <p><a class="btn" href={OCR_MATERIALS} rel="noopener">Get the booklet from AQA</a></p>
-  <h2>What the booklet gives you</h2>
+  <h2 class="h-ico"><Icon name="sigma" />What the booklet gives you</h2>
   {sheet.map(([h, items]) => <><h3>{h}</h3><ul>{items.map((x) => <li>{x}</li>)}</ul></>)}
-  <h2>Not on the booklet: learn these</h2>
+  <h2 class="h-ico"><Icon name="lightbulb" />Not on the booklet: learn these</h2>
   <div class="table-wrap"><table><thead><tr><th>Area</th><th>What to know</th></tr></thead><tbody>{learn.map(([a, b]) => <tr><td>{a}</td><td>{b}</td></tr>)}</tbody></table></div>
   <p class="muted">Both lists were retyped by the site from AQA's booklet and specification and are being checked by our tutor. If something here differs from the booklet in front of you, the booklet is right: please <a href="/report/">tell us</a>.</p>
-  <h2>Using it in the exam</h2>
+  <h2 class="h-ico"><Icon name="lightbulb" />Using it in the exam</h2>
   <ul>
     <li>Find the equation in the booklet, write it down, then substitute. Writing the equation first often earns a mark even if the answer goes wrong.</li>
     <li>Use the constants to the figures printed. Mark schemes are written from those values.</li>

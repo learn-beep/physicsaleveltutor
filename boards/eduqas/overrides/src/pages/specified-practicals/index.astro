@@ -1,4 +1,5 @@
 ---
+import Icon from '../../components/Icon.astro';
 import Base from '../../layouts/Base.astro';
 import { allQuestions, topicByslug } from '../../lib/data';
 import spec from '../../data/spec.json';
@@ -42,12 +43,12 @@ const ref = (q) => `${q.series.replace('June ', 'Jun ').replace('October ', 'Oct
 <Base title="Eduqas A-level Physics specified practicals: all 26, with every past-paper question" description="The 26 Eduqas A-level Physics specified practicals: what each involves, what the written papers ask about it, and every past-paper question on it, with mark schemes. Plus the other practical-skills questions." context="practicals" leadLine="Practical questions carry a large share of the marks on every component. A tutor can take you through each specified practical.">
   <h1>Specified practicals</h1>
   <p>The Eduqas specification lists 26 specified practicals (16 of them in the AS). The written papers test them directly and through the practical marks shown in each mark scheme's Prac column. Below is what each involves, what the papers ask, and every past-paper question on it. There are {practical.length} practical question parts in total; <a href="/questions/type/practical-questions/">see them all with their mark schemes</a>.</p>
-  <h2>The 26 specified practicals</h2>
+  <h2 class="h-ico"><Icon name="flask" />The 26 specified practicals</h2>
   <div class="table-wrap"><table><thead><tr><th>Practical</th><th>What the papers ask</th><th>Questions</th></tr></thead>
   <tbody>{prac.map((p) => <tr><td><a href={`#${p.id}`}>{p.id}</a> {p.name}{p.as ? ' (AS)' : ''}</td><td>{how[p.id] || ''}</td><td>{byP[p.id].length}</td></tr>)}</tbody></table></div>
   <p class="muted">Descriptions written by the site from the specification and the mark schemes; being checked by our tutor. The practical endorsement is assessed by your teacher and reported separately as a pass.</p>
-  {prac.filter((p) => byP[p.id].length).map((p) => <section id={p.id}><h2>{p.id}: {p.name}</h2><p class="muted">{how[p.id]}</p>
+  {prac.filter((p) => byP[p.id].length).map((p) => <section id={p.id}><h2 class="h-ico"><Icon name="flask" />{p.id}: {p.name}</h2><p class="muted">{how[p.id]}</p>
     <ul class="qlinks">{byP[p.id].sort((a, b) => b.year - a.year).map((q) => <li><a href={`/questions/${q.topics[0]}/#${q.id}`}>{ref(q)}</a> <span class="muted">{q.marks} mark{q.marks === 1 ? '' : 's'} · {topicByslug.get(q.topics[0])?.name}</span></li>)}</ul></section>)}
-  <section id="skills"><h2>Other practical-skills questions</h2><p class="muted">Questions with practical marks or on experimental method, uncertainties and evaluation that are not tied to one specified practical.</p>
+  <section id="skills"><h2 class="h-ico"><Icon name="flask" />Other practical-skills questions</h2><p class="muted">Questions with practical marks or on experimental method, uncertainties and evaluation that are not tied to one specified practical.</p>
     <details class="spec-fold"><summary>{other.length} questions</summary><ul class="qlinks">{other.sort((a, b) => b.year - a.year).map((q) => <li><a href={`/questions/${q.topics[0]}/#${q.id}`}>{ref(q)}</a> <span class="muted">{q.marks} mark{q.marks === 1 ? '' : 's'} · {topicByslug.get(q.topics[0])?.name}</span></li>)}</ul></details></section>
 </Base>

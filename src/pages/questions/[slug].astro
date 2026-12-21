@@ -1,4 +1,5 @@
 ---
+import { groupIcon } from '../../lib/icons.js';
 import Base from '../../layouts/Base.astro';
 import QuestionCard from '../../components/QuestionCard.astro';
 import Motif from '../../components/Motif.astro';
@@ -22,7 +23,7 @@ const motifKind = motifFor(topic);
 const where = whereExamined(topic);
 ---
 <Base title={`${topic.name}: AQA A-level Physics past-paper questions with mark schemes`} description={`Every AQA Physics past-paper question on ${topic.name.toLowerCase()} since 2016 (${current.length} parts), with mark schemes and examiners' comments, filtered by question type.`} context={`topic:${topic.slug}`}>
-  <div class="topic-head"><h1>{topic.name} <span class={badgeClass(topic.group)}>{badgeText(topic.group)}</span></h1><Motif kind={motifKind} /></div>
+  <div class="topic-head"><h1><Icon name={groupIcon(topic.group)} class="ico h1-ico" />{topic.name} <span class={badgeClass(topic.group)}>{badgeText(topic.group)}</span></h1><Motif kind={motifKind} /></div>
   <div class="where">
     <dl>
       <dt>Where it is examined</dt><dd>{where}</dd>
@@ -35,14 +36,14 @@ const where = whereExamined(topic);
 
   {deck ? <div class="btn-row"><a class="btn btn-accent" href={`/questions/${topic.slug}/terms/`}><Icon name="layers" />Key terms cards ({deck.terms.length})</a><a class="btn" href="/practice/define/"><Icon name="target" />Define-it drill</a></div> : <p class="muted">Notes and key-term cards for this topic are being written by our tutors. The past-paper questions below are ready now.</p>}
 
-  <h2>Specification statements</h2>
+  <h2 class="h-ico"><Icon name="checklist" />Specification statements</h2>
   <details class="spec-fold"><summary>Show the {topic.statements.length} statements from the specification</summary><ul class="spec-list">{topic.statements.map((id) => <li><strong>{id}</strong> {topic.statementText[id]}</li>)}</ul></details>
 
-  {essays.length > 0 && <><h2>Six-mark extended response questions on this topic</h2>
+  {essays.length > 0 && <><h2 class="h-ico"><Icon name="pen" />Six-mark extended response questions on this topic</h2>
   <div class="table-wrap"><table><thead><tr><th>Series</th><th>Paper</th><th>Q</th><th>What it asks</th></tr></thead>
   <tbody>{essays.map((q) => <tr><td>{q.series}</td><td>{q.level === 'AS' ? 'AS ' : ''}{q.paper}</td><td><a href={`#${q.id}`}>{q.question}</a></td><td>{(q.text.split('\n').filter((l) => /^\(?[a-z]\)?\*|\*/.test(l) || /\b(Explain|Describe|Determine|Plan|Suggest|Use|Analyse|Compare|Outline|Deduce|Identify|Calculate)\b/.test(l)).slice(0, 2).join(' ') || q.text.split('\n')[0]).replace(/^\(?[a-z0-9]+\)?\*?\s*/i, '').slice(0, 220)}</td></tr>)}</tbody></table></div></>}
 
-  <h2>Past-paper questions</h2>
+  <h2 class="h-ico"><Icon name="file" />Past-paper questions</h2>
   <p><a class="btn" href={`/questions/${topic.slug}/print/`}><Icon name="printer" />Print this topic as a pack</a></p>
   <div class="filterbar"><div class="chips" role="group" aria-label="Filter">
     <button class="chip" type="button" aria-pressed="true" data-filter="">All ({current.length})</button>

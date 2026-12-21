@@ -9,14 +9,14 @@ const byTopic = allTopics.map((t) => [t, lor.filter((q) => q.topics.includes(t.s
 <Base title="Every Eduqas A-level Physics six-mark QER question, by topic, with a timed tool" description="All the six-mark quality of extended response (QER) questions set on Eduqas Physics since 2016, grouped by topic, with a timed practice tool that reveals the mark scheme's bands and indicative content." context="six-mark-questions" leadLine="Stuck in the middle band on the QER questions? Message us.">
   <h1>Six-mark QER questions</h1>
   <p>{lor.length} quality of extended response (QER) questions, grouped by topic. Each A-level component and each AS component usually has one, worth six marks. Pick one to answer under timed conditions (about eight minutes), then open the mark scheme with its bands and indicative content and decide your band.</p>
-  <h2>How they are marked</h2>
+  <h2 class="h-ico"><Icon name="check" />How they are marked</h2>
   <div class="table-wrap"><table><thead><tr><th>Band</th><th>Marks</th><th>What it takes</th></tr></thead><tbody>
     <tr><td>Top band</td><td>5–6</td><td>All the indicative content, or nearly all, with a sustained line of reasoning that is coherent, relevant and logically structured.</td></tr>
     <tr><td>Middle band</td><td>3–4</td><td>Some of each part of the indicative content, with a line of reasoning that is partly coherent and mostly relevant.</td></tr>
     <tr><td>Bottom band</td><td>1–2</td><td>A few relevant points, with a basic line of reasoning that may lack structure.</td></tr>
   </tbody></table></div>
   <p class="muted">The examiner chooses the band from how much of the indicative content the answer covers and how well the reasoning is linked, then the higher or lower mark in that band. Cover every part the question asks for. Summary written by the site from Eduqas's mark schemes; being checked by our tutor.</p>
-  <h2>Timed practice</h2>
+  <h2 class="h-ico"><Icon name="timer" />Timed practice</h2>
   <div class="panel">
     <div class="chips" id="topic-chips">{byTopic.map(([t]) => <button class="chip" type="button" data-topic={t.slug} aria-pressed="false">{t.name.split(':')[0]}</button>)}</div>
     <div class="chips" data-group="level"><button class="chip" type="button" data-v="" aria-pressed="true">Either</button><button class="chip" type="button" data-v="A level">A level</button><button class="chip" type="button" data-v="AS">AS</button></div>
@@ -26,7 +26,7 @@ const byTopic = allTopics.map((t) => [t, lor.filter((q) => q.topics.includes(t.s
     <div class="playbar"><span id="which"></span><span class="timer" id="timer">8:00</span><button class="btn" type="button" id="starttimer"><Icon name="timer" />Start the clock</button></div>
     <div id="card"></div>
   </div>
-  <h2>All the questions by topic</h2>
+  <h2 class="h-ico"><Icon name="pen" />All the questions by topic</h2>
   {byTopic.map(([t, qs]) => <><h3><a href={`/questions/${t.slug}/`}>{t.name}</a> <span class="muted">({qs.length})</span></h3>
     <div class="table-wrap"><table><thead><tr><th>Series</th><th>Paper</th><th>What it asks</th></tr></thead>
     <tbody>{qs.map((q) => <tr><td>{q.series}</td><td>{q.level === 'AS' ? 'AS ' : ''}{q.paper} Q{q.question}</td><td><a href={`/questions/${t.slug}/#${q.id}`}>{title(q)}</a></td></tr>)}</tbody></table></div></>)}

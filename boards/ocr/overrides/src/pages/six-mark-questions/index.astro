@@ -9,14 +9,14 @@ const byTopic = allTopics.map((t) => [t, lor.filter((q) => q.topics.includes(t.s
 <Base title="Every OCR A-level Physics A six-mark level of response question, by topic, with a timed tool" description="All the six-mark level of response (LoR) questions set on OCR Physics A since 2016, grouped by topic, with a timed practice tool that reveals the mark scheme's levels and indicative content." context="six-mark-questions" leadLine="Stuck at Level 2 on the six-markers? Message us.">
   <h1>Six-mark level of response questions</h1>
   <p>{lor.length} six-mark questions marked by level, grouped by topic. They are the questions marked with an asterisk (*) on the paper. Every A-level paper (1, 2 and 3) has two, and so does AS Paper 2; AS Paper 1 has none. Pick one to answer under timed conditions (about eight minutes), then open the mark scheme with its levels and indicative content and decide your level.</p>
-  <h2>How they are marked</h2>
+  <h2 class="h-ico"><Icon name="check" />How they are marked</h2>
   <div class="table-wrap"><table><thead><tr><th>Level</th><th>Marks</th><th>What it takes</th></tr></thead><tbody>
     <tr><td>Level 3</td><td>5–6</td><td>Clear and correct physics on every part of the question, with a well-developed line of reasoning that is clear and logically structured; the information is relevant and substantiated.</td></tr>
     <tr><td>Level 2</td><td>3–4</td><td>Some correct physics on most of the question, with a line of reasoning that has some structure; the information is mostly relevant and supported by some evidence.</td></tr>
     <tr><td>Level 1</td><td>1–2</td><td>A few relevant points; the information is basic and communicated in an unstructured way.</td></tr>
   </tbody></table></div>
   <p class="muted">The examiner decides the level from the physics and how well it is linked, then the higher or lower mark in that level from the quality of the communication. Most questions have two or three strands (for example: describe the method, explain the physics, say how to analyse the results): cover every strand. Summary written by the site from OCR's mark schemes; being checked by our tutor.</p>
-  <h2>Timed practice</h2>
+  <h2 class="h-ico"><Icon name="timer" />Timed practice</h2>
   <div class="panel">
     <div class="chips" id="topic-chips">{byTopic.map(([t]) => <button class="chip" type="button" data-topic={t.slug} aria-pressed="false">{t.name.split(':')[0]}</button>)}</div>
     <div class="chips" data-group="level"><button class="chip" type="button" data-v="" aria-pressed="true">Either</button><button class="chip" type="button" data-v="A level">A level</button><button class="chip" type="button" data-v="AS">AS</button></div>
@@ -26,7 +26,7 @@ const byTopic = allTopics.map((t) => [t, lor.filter((q) => q.topics.includes(t.s
     <div class="playbar"><span id="which"></span><span class="timer" id="timer">8:00</span><button class="btn" type="button" id="starttimer"><Icon name="timer" />Start the clock</button></div>
     <div id="card"></div>
   </div>
-  <h2>All the questions by topic</h2>
+  <h2 class="h-ico"><Icon name="pen" />All the questions by topic</h2>
   {byTopic.map(([t, qs]) => <><h3><a href={`/questions/${t.slug}/`}>{t.name}</a> <span class="muted">({qs.length})</span></h3>
     <div class="table-wrap"><table><thead><tr><th>Series</th><th>Paper</th><th>What it asks</th></tr></thead>
     <tbody>{qs.map((q) => <tr><td>{q.series}</td><td>{q.level === 'AS' ? 'AS ' : ''}{q.paper} Q{q.question}</td><td><a href={`/questions/${t.slug}/#${q.id}`}>{title(q)}</a></td></tr>)}</tbody></table></div></>)}

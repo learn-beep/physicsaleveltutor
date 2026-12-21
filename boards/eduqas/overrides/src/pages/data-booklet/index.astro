@@ -1,4 +1,5 @@
 ---
+import Icon from '../../components/Icon.astro';
 import Base from '../../layouts/Base.astro';
 import { OCR_MATERIALS } from '../../lib/data';
 // From the Eduqas A-level Physics Data Booklet (as issued with the June 2025 papers). Retyped by the site; being checked by our tutor.
@@ -23,12 +24,12 @@ const learn = [
   <h1>The Eduqas Data Booklet: what is given, and what to learn</h1>
   <p>Every Eduqas A-level and AS Physics paper comes with a <strong>Data Booklet</strong>: constants and conversions, the equations for each component, the option equations and a page of maths. From 2024 it is printed as a separate insert with each paper. The past-paper questions on this site do not include it, so have a copy beside you when you practise.</p>
   <p><a class="btn" href={OCR_MATERIALS} rel="noopener">Get the papers and booklets from Eduqas</a></p>
-  <h2>What the booklet gives you</h2>
+  <h2 class="h-ico"><Icon name="sigma" />What the booklet gives you</h2>
   {sheet.map(([h, items]) => <><h3>{h}</h3><ul>{items.map((x) => <li>{x}</li>)}</ul></>)}
-  <h2>Not in the booklet: learn these</h2>
+  <h2 class="h-ico"><Icon name="lightbulb" />Not in the booklet: learn these</h2>
   <div class="table-wrap"><table><thead><tr><th>Area</th><th>What to know</th></tr></thead><tbody>{learn.map(([a, b]) => <tr><td>{a}</td><td>{b}</td></tr>)}</tbody></table></div>
   <p class="muted">Both lists were retyped by the site from Eduqas's booklet and specification and are being checked by our tutor. If something here differs from the booklet in front of you, the booklet is right: please <a href="/report/">tell us</a>. The AS booklet is a shorter version covering the AS content.</p>
-  <h2>Using it in the exam</h2>
+  <h2 class="h-ico"><Icon name="lightbulb" />Using it in the exam</h2>
   <ul>
     <li>Find the equation, write it down, then substitute. The equation line often earns a mark even if the arithmetic goes wrong.</li>
     <li>Note the symbols: the booklet uses x for displacement in the equations of motion, W for the Wien constant and ε for strain and the phase constant.</li>

@@ -1,4 +1,5 @@
 ---
+import Icon from '../../components/Icon.astro';
 import Base from '../../layouts/Base.astro';
 import { allQuestions, topicByslug } from '../../lib/data';
 // Eduqas mark schemes have a Maths column; the question bank also tags the maths skill each part uses.
@@ -24,10 +25,10 @@ const anchor = (c) => c.toLowerCase().replace(/[^a-z]+/g, '-');
   <h1>Calculations and maths skills</h1>
   <p>At least 40% of the marks in A-level Physics are for mathematical skills. Eduqas mark schemes show them in a Maths column: {mathsMarked.length} past-paper parts carry at least one maths mark. Below is how each kind of maths is examined and every question tagged to it ({calcs.length} straight calculations and {showThat.length} show that questions in all). Set out the working: the mark schemes give marks for each step and allow an error carried forward, and a bare wrong answer earns nothing.</p>
   <p><a class="btn" href="/questions/type/calculations/">All calculation questions with mark schemes</a> <a class="btn" href="/data-booklet/">What the Data Booklet gives you</a></p>
-  <h2>The skills</h2>
+  <h2 class="h-ico"><Icon name="calculator" />The skills</h2>
   <div class="table-wrap"><table><thead><tr><th>Skill</th><th>How it is examined</th><th>Questions</th></tr></thead>
   <tbody>{SK.map((c) => <tr><td><a href={`#${anchor(c)}`}>{c}</a></td><td>{how[c]}</td><td>{codes[c].qs.length}</td></tr>)}</tbody></table></div>
   <p class="muted">Explanations written by the site from the specification's mathematical requirements and the mark schemes; being checked by our tutor.</p>
-  {SK.map((c) => <section id={anchor(c)}><h2>{c}</h2><p class="muted">{how[c]}</p>
+  {SK.map((c) => <section id={anchor(c)}><h2 class="h-ico"><Icon name="calculator" />{c}</h2><p class="muted">{how[c]}</p>
     <details class="spec-fold"><summary>{codes[c].qs.length} questions</summary><ul class="qlinks">{codes[c].qs.sort((a, b) => b.year - a.year).map((q) => <li><a href={`/questions/${q.topics[0]}/#${q.id}`}>{ref(q)}</a> <span class="muted">{q.marks} mark{q.marks === 1 ? '' : 's'} · {topicByslug.get(q.topics[0])?.name}</span></li>)}</ul></details></section>)}
 </Base>

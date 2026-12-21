@@ -1,4 +1,5 @@
 ---
+import Icon from '../../components/Icon.astro';
 import Base from '../../layouts/Base.astro';
 import { allPapers, OCR_MATERIALS } from '../../lib/data';
 const seriesList = [...new Set(allPapers.map((p) => p.series))];
@@ -8,12 +9,12 @@ const cell = (series, spec, code) => allPapers.find((p) => p.series === series &
   <h1>Eduqas A-level Physics past papers</h1>
   <p>Every A420QS and B420QS series since 2016, from Eduqas's own downloads. Each paper page lists every question with its topic, marks and type, and shows the questions with their mark schemes and the examiners' comments.</p>
   <p><a class="btn" href={OCR_MATERIALS} rel="noopener">Eduqas past papers and mark schemes</a></p>
-  <h2>A level (A420QS)</h2>
+  <h2 class="h-ico"><Icon name="file" />A level (A420QS)</h2>
   <div class="table-wrap"><table>
     <thead><tr><th>Series</th><th>Component 1</th><th>Component 2</th><th>Component 3</th></tr></thead>
     <tbody>{seriesList.filter((s) => allPapers.some((p) => p.series === s && p.spec === 'A420QS')).map((s) => <tr><td>{s}</td>{['C1', 'C2', 'C3'].map((n) => { const p = cell(s, 'A420QS', n); return <td>{p ? <a href={`/past-papers/${p.slug}/`}>{p.paper}</a> : '—'}</td>; })}</tr>)}</tbody>
   </table></div>
-  <h2 id="as">AS (B420QS)</h2>
+  <h2 id="as" class="h-ico"><Icon name="file" />AS (B420QS)</h2>
   <div class="table-wrap"><table>
     <thead><tr><th>Series</th><th>Component 1</th><th>Component 2</th></tr></thead>
     <tbody>{seriesList.filter((s) => allPapers.some((p) => p.series === s && p.spec === 'B420QS')).map((s) => <tr><td>{s}</td>{['C1', 'C2'].map((n) => { const p = cell(s, 'B420QS', n); return <td>{p ? <a href={`/past-papers/${p.slug}/`}>{p.paper}</a> : '—'}</td>; })}</tr>)}</tbody>

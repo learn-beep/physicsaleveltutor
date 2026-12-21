@@ -1,4 +1,5 @@
 ---
+import Icon from '../../components/Icon.astro';
 import Base from '../../layouts/Base.astro';
 import b from '../../data/boundaries.json';
 const grades = ['A*', 'A', 'B', 'C', 'D', 'E'];
@@ -6,7 +7,7 @@ const grades = ['A*', 'A', 'B', 'C', 'D', 'E'];
 <Base title="Eduqas A-level Physics grade boundaries 2022–2026 and grade calculator" description="Every Eduqas A-level Physics (A420QS) overall grade boundary since 2022, with a calculator that turns your three component marks into a total out of 320, a grade and the marks you need for the next one." context="grade-boundaries" leadLine="Short of the grade you need? A tutor can work out exactly where the marks are.">
   <h1>Grade boundaries and grade calculator</h1>
   <p>Components 1 and 2 are marked out of 100 and Component 3 out of 120 (100 for Section A and 20 for your option). Eduqas adds the three raw marks, so the overall boundaries are out of 320 (Components 1 and 2 are 31.25% of the A level each and Component 3 is 37.5%). Boundaries move every year with the difficulty of the papers, so use the last few series as a range, not a target.</p>
-  <h2>Grade calculator</h2>
+  <h2 class="h-ico"><Icon name="calculator" />Grade calculator</h2>
   <div class="calc" id="calc">
     <label>Component 1 mark (out of 100) <input type="number" min="0" max="100" id="p1" inputmode="numeric" /></label>
     <label>Component 2 mark (out of 100) <input type="number" min="0" max="100" id="p2" inputmode="numeric" /></label>
@@ -15,11 +16,11 @@ const grades = ['A*', 'A', 'B', 'C', 'D', 'E'];
     <div class="result" id="result">Enter your marks</div>
     <div class="muted" id="next"></div>
   </div>
-  <h2>A level (A420QS), out of 320</h2>
+  <h2 class="h-ico"><Icon name="chart" />A level (A420QS), out of 320</h2>
   <div class="table-wrap"><table><thead><tr><th>Series</th>{grades.map((g) => <th>{g}</th>)}</tr></thead>
     <tbody>{b.alevel.map((r) => <tr><td>{r.series}</td>{grades.map((g) => <td>{r[g]}</td>)}</tr>)}</tbody></table></div>
   <p class="muted">{b.source}</p>
-  <h2>AS (B420QS), out of 150</h2>
+  <h2 class="h-ico"><Icon name="chart" />AS (B420QS), out of 150</h2>
   <div class="table-wrap"><table><thead><tr><th>Series</th>{grades.slice(1).map((g) => <th>{g}</th>)}</tr></thead>
     <tbody>{b.as.map((r) => <tr><td>{r.series}</td>{grades.slice(1).map((g) => <td>{r[g]}</td>)}</tr>)}</tbody></table></div>
   <script define:vars={{ rows: b.alevel }}>

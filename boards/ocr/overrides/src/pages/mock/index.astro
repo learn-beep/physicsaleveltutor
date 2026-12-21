@@ -6,11 +6,11 @@ import Icon from '../../components/Icon.astro';
   <h1>Mini-mock builder</h1>
   <p>Assembles a paper from real OCR questions in the shape of the exam. A-level Papers 1 and 2 are 15 multiple-choice questions (Section A) and 85 marks of structured questions (Section B), in 2 hours 15 minutes. Paper 3 is 70 marks of structured questions on all six modules, in 1 hour 30 minutes. AS Paper 1 is 20 multiple-choice questions and 50 marks of structured questions; AS Paper 2 is 70 marks of structured questions, each in 1 hour 30 minutes. Structured questions are kept whole, so every part has the information it needs. Have the Data, Formulae and Relationships Booklet beside you.</p>
   <div class="panel" id="setup">
-    <h3>Paper</h3>
+    <h3 class="h-ico"><Icon name="file" />Paper</h3>
     <div class="chips" data-group="paper"><button class="chip" type="button" data-v="Paper 1" aria-pressed="true">Paper 1 (Modules 1, 2, 3 and 5)</button><button class="chip" type="button" data-v="Paper 2">Paper 2 (Modules 1, 2, 4 and 6)</button><button class="chip" type="button" data-v="Paper 3">Paper 3 (all modules)</button></div>
-    <h3>Level</h3>
+    <h3 class="h-ico"><Icon name="layers" />Level</h3>
     <div class="chips" data-group="level"><button class="chip" type="button" data-v="A level" aria-pressed="true">A level</button><button class="chip" type="button" data-v="AS">AS</button></div>
-    <h3>Length</h3>
+    <h3 class="h-ico"><Icon name="timer" />Length</h3>
     <div class="chips" data-group="part"><button class="chip" type="button" data-v="A" aria-pressed="true">Multiple choice only</button><button class="chip" type="button" data-v="B">Structured questions, about 40 marks</button><button class="chip" type="button" data-v="full">Full paper</button></div>
     <p class="muted" id="shape"></p>
     <div><button class="btn btn-accent" type="button" id="build">Build my mock</button></div>
