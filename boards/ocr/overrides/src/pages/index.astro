@@ -13,6 +13,13 @@ const latest = allPapers.filter((p) => p.kind === 'exam').map((p) => p.series).s
 <Base title="OCR A-level Physics A: past-paper questions by topic, mark schemes and tutors" description="Free OCR A-level and AS Physics A (H556, H156) past-paper questions by topic, mark schemes, examiners' comments, practice and the data booklet, with a specialist physics tutor." context="home" leadLine="Not sure where to start? Tell us the year group and target grade and we will arrange a trial session.">
   <h1>OCR A-level Physics A, one topic at a time</h1>
   <p>{current.toLocaleString()} question parts from {allPapers.length} OCR Physics papers from June 2016 to {latest}, sorted by topic, with the mark scheme and the examiner's comment one tap away. Free, no sign-up.</p>
+  <nav class="tool-strip" aria-label="Key tools">
+    <a href="/practice/"><Icon name="target" />Practice</a>
+    <a href="/past-papers/"><Icon name="file" />Past papers</a>
+    <a href="/data-booklet/"><Icon name="book" />Data booklet</a>
+    <a href="/maths-skills/"><Icon name="calculator" />Calculations</a>
+    <a href="/pag-practicals/"><Icon name="checklist" />Practicals</a>
+  </nav>
   <p class="muted">OCR A-level Physics A (H556) and AS (H156). Modules 1 to 4 are the AS content; Module 5 (Newtonian world and astrophysics) and Module 6 (Particles and medical physics) are A-level only. There are no options. The June 2026 papers will be added when OCR makes them public.</p>
 
   <p class="board-note">This is the <strong>OCR Physics A</strong> section. Studying another board? <a href="/">Go to the {"AQ" + "A"} section</a> or <a href="/eduqas/">the Eduqas section</a>.</p>
@@ -22,14 +29,6 @@ const latest = allPapers.filter((p) => p.kind === 'exam').map((p) => p.series).s
     <dl><div><dt>Checklist ticks</dt><dd id="pr-ticks">0</dd></div><div><dt>Questions marked</dt><dd id="pr-q">0</dd></div><div><dt>Weakest topic</dt><dd id="pr-weak">—</dd></div></dl>
     <a href="/planner/">Build a plan from these</a> · <a href="/specification/">Checklist</a>
   </div>
-
-  <nav class="tool-strip" aria-label="Key tools">
-    <a href="/practice/"><Icon name="target" />Practice</a>
-    <a href="/past-papers/"><Icon name="file" />Past papers</a>
-    <a href="/data-booklet/"><Icon name="book" />Data booklet</a>
-    <a href="/maths-skills/"><Icon name="calculator" />Calculations</a>
-    <a href="/pag-practicals/"><Icon name="checklist" />Practicals</a>
-  </nav>
 
   <label for="topic-search" class="muted h-ico"><Icon name="search" />Find a topic</label>
   <input id="topic-search" class="search" type="search" placeholder="e.g. momentum, capacitors, stars, medical imaging" autocomplete="off" />

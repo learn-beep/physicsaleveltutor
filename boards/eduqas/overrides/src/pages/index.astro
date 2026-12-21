@@ -13,6 +13,13 @@ const latest = allPapers.filter((p) => p.kind === 'exam').map((p) => p.series).s
 <Base title="Eduqas A-level Physics: past-paper questions by topic, mark schemes and tutors" description="Free Eduqas (WJEC) A-level and AS Physics past-paper questions by topic, mark schemes, examiners' comments, practice and the Data Booklet, with a specialist physics tutor." context="home" leadLine="Not sure where to start? Tell us the year group and target grade and we will arrange a trial session.">
   <h1>Eduqas A-level Physics, one topic at a time</h1>
   <p>{current.toLocaleString()} question parts from {allPapers.length} Eduqas Physics papers from June 2016 to {latest}, sorted by topic, with the mark scheme and the examiner's comment one tap away. Free, no sign-up.</p>
+  <nav class="tool-strip" aria-label="Key tools">
+    <a href="/practice/"><Icon name="target" />Practice</a>
+    <a href="/past-papers/"><Icon name="file" />Past papers</a>
+    <a href="/data-booklet/"><Icon name="book" />Data Booklet</a>
+    <a href="/maths-skills/"><Icon name="calculator" />Calculations</a>
+    <a href="/specified-practicals/"><Icon name="checklist" />Practicals</a>
+  </nav>
   <p class="muted">WJEC Eduqas A-level A420QS and AS B420QS Physics. A level is three components: Newtonian physics; Electricity and the universe; Light, nuclei and options (one of Alternating currents, Medical physics, The physics of sports, Energy and the environment). The June 2026 papers will be added when Eduqas makes them public.</p>
 
   <p class="board-note">This is the <strong>Eduqas</strong> section. Studying AQA (7408 / 7407)? <a href="/">Go to the AQA section</a>. Studying OCR Physics A (H556 / H156)? <a href="/ocr/">Go to the OCR section</a>.</p>
@@ -22,14 +29,6 @@ const latest = allPapers.filter((p) => p.kind === 'exam').map((p) => p.series).s
     <dl><div><dt>Checklist ticks</dt><dd id="pr-ticks">0</dd></div><div><dt>Questions marked</dt><dd id="pr-q">0</dd></div><div><dt>Weakest topic</dt><dd id="pr-weak">—</dd></div></dl>
     <a href="/planner/">Build a plan from these</a> · <a href="/specification/">Checklist</a>
   </div>
-
-  <nav class="tool-strip" aria-label="Key tools">
-    <a href="/practice/"><Icon name="target" />Practice</a>
-    <a href="/past-papers/"><Icon name="file" />Past papers</a>
-    <a href="/data-booklet/"><Icon name="book" />Data Booklet</a>
-    <a href="/maths-skills/"><Icon name="calculator" />Calculations</a>
-    <a href="/specified-practicals/"><Icon name="checklist" />Practicals</a>
-  </nav>
 
   <label for="topic-search" class="muted h-ico"><Icon name="search" />Find a topic</label>
   <input id="topic-search" class="search" type="search" placeholder="e.g. kinematics, capacitance, photons, vibrations" autocomplete="off" />
@@ -55,7 +54,6 @@ const latest = allPapers.filter((p) => p.kind === 'exam').map((p) => p.series).s
     <a class="tile-card" href="/grade-boundaries/"><Icon name="calendar" /><strong>Boundaries and dates</strong><span>Grade calculator and the 2027 exam dates with a countdown</span></a>
     <a class="tile-card" href="/tutors/"><Icon name="users" /><strong>Your tutor</strong><span>Online one-to-one lessons with Rosey, who currently teaches A-level physics at a top sixth-form college</span></a>
   </div>
-
 
   <script define:vars={{ topics, icons }}>
     try {
