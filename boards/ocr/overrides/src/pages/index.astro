@@ -9,6 +9,7 @@ const topics = allTopics.map((t) => ({ slug: t.slug, name: t.name, parts: t.part
 const icons = Object.fromEntries([...new Set(topics.map((t) => t.k))].map((k) => [k, iconSvg(k)]));
 const current = allQuestions.filter((q) => !q.notCurrentSpec).length;
 const latest = allPapers.filter((p) => p.kind === 'exam').map((p) => p.series).sort((a, b) => Number(b.split(' ')[1]) - Number(a.split(' ')[1]))[0];
+import BiologyPromo from '../components/BiologyPromo.astro';
 ---
 <Base title="OCR A-level Physics A: past-paper questions by topic, mark schemes and tutors" description="Free OCR A-level and AS Physics A (H556, H156) past-paper questions by topic, mark schemes, examiners' comments, practice and the data booklet, with a specialist physics tutor." context="home" leadLine="Not sure where to start? Tell us the year group and target grade and we will arrange a trial session.">
   <h1>OCR A-level Physics A, one topic at a time</h1>
@@ -55,6 +56,7 @@ const latest = allPapers.filter((p) => p.kind === 'exam').map((p) => p.series).s
     <a class="tile-card" href="/tutors/"><Icon name="users" /><strong>Your tutor</strong><span>Online one-to-one lessons with Rosey, who currently teaches A-level physics at a top sixth-form college</span></a>
   </div>
 
+  <BiologyPromo placement="home" variant="line" />
   <script define:vars={{ topics, icons }}>
     try {
       const ticks = JSON.parse(localStorage.getItem('malt-ocr-spec') || '{}'), scores = JSON.parse(localStorage.getItem('malt-ocr-scores') || '{}');
