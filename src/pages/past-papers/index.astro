@@ -6,7 +6,7 @@ const seriesList = [...new Set(allPapers.map((p) => p.series))];
 const cell = (series, spec, code) => allPapers.find((p) => p.series === series && p.spec === spec && String(p.paperNo).replace(/^0/, '') === code);
 const OPTS = [['3BA', 'Astro'], ['3BB', 'Medical'], ['3BC', 'Engineering'], ['3BD', 'Turning points'], ['3BE', 'Electronics']];
 ---
-<Base title="AQA A-level Physics past papers (7408 and AS 7407) 2016–2025 with question-by-question tables" context="past-papers">
+<Base title="AQA A-level Physics past papers (7408 and AS 7407) 2016–2025 with question-by-question tables" description="Every AQA A-level Physics (7408) and AS (7407) past paper since 2016. Each paper page lists every question with its topic, marks and type, with the mark schemes and the examiners' comments." context="past-papers">
   <h1>AQA A-level Physics past papers</h1>
   <p>Every 7408 and 7407 series since 2016, all from AQA's own downloads. Each paper page lists every question with its topic, marks and type, and shows the questions with their mark schemes and examiner's comments.</p>
   <p><a class="btn" href={OCR_MATERIALS} rel="noopener">AQA's assessment resources</a></p>

@@ -1,0 +1,209 @@
+# A-level Physics Tutor (physicsaleveltutor.com)
+
+> Free A-level Physics revision for three exam boards: AQA (7408), Eduqas (A420QS) and OCR A (H556). Past-paper questions sorted by topic with mark schemes and examiners' comments, practice tools and reference pages. The site also offers online one-to-one A-level Physics tutoring.
+
+Past-paper questions, mark schemes and examiner reports are the copyright of the exam boards and are shown free for study. The site is run by aleveltutors.online Limited (Winchester, England). All tutoring is online.
+
+## Exam board home pages
+
+- [AQA A-level Physics](https://www.physicsaleveltutor.com/): site home page
+- [Eduqas A-level Physics](https://www.physicsaleveltutor.com/eduqas/)
+- [OCR A-level Physics A](https://www.physicsaleveltutor.com/ocr/)
+
+## Tutoring
+
+- [A-level physics tutor (AQA, OCR and Eduqas): Rosey, online one-to-one](https://www.physicsaleveltutor.com/tutors/): online one-to-one lessons with Rosey for AQA, OCR and Eduqas students; £100 per hour
+
+## AQA A-level Physics
+
+- [Questions by topic](https://www.physicsaleveltutor.com/questions/): Every AQA Physics past-paper question since 2016 sorted into 45 topics, from measurements to the Paper 3 options, each with mark schemes and examiners' comments.
+- [AQA A-level Physics past papers](https://www.physicsaleveltutor.com/past-papers/)
+- [Practice](https://www.physicsaleveltutor.com/practice/): Pick topics and question types, work through real AQA past-paper questions one at a time, with instant marking for multiple choice and self-marking against the mark scheme for the rest. Scores by topic are saved in your browser.
+- [Mini-mock builder](https://www.physicsaleveltutor.com/mock/): Build a timed mini-mock from real AQA Physics past-paper questions in the shape of Paper 1, 2 or 3 with your option (or the AS papers): the multiple-choice section, whole structured questions, or a full paper. Play it on screen or print it with the mark schemes.
+- [Specification checklist](https://www.physicsaleveltutor.com/specification/): All 641 content statements of the AQA A-level Physics specification (7408) as a tickable checklist, from measurements to the five options, with the AS content (sections 3.1 to 3.5) marked and links to the past-paper questions for each topic.
+- [What comes up, paper by paper](https://www.physicsaleveltutor.com/analysis/)
+- [Exam dates: Summer 2027](https://www.physicsaleveltutor.com/exam-dates/): Paper 1, 2 and 3 dates for AQA A-level Physics in Summer 2027, from AQA's timetable, with a countdown to Paper 1.
+- [Flashcards](https://www.physicsaleveltutor.com/flashcards/): Free flashcards for AQA A-level Physics: the key terms and definitions for each topic, with the examiners' notes on how each is asked, spaced repetition saved in your browser, and a define-it drill from real definition questions.
+- [A-level Physics formula sheet: the AQA data and formulae booklet](https://www.physicsaleveltutor.com/formula-sheet/): What is on the AQA A-level Physics data and formulae booklet (constants, particle tables and every equation section from photons to the options), and what is not on it and has to be learnt: uncertainties, the potential divider, W = mg, v = 2πr/T and the definitions.
+- [Grade boundaries and grade calculator](https://www.physicsaleveltutor.com/grade-boundaries/): Every AQA A-level Physics (7408) overall grade boundary since 2022, with a calculator that turns your three paper marks into a total out of 250, a grade and the marks you need for the next one.
+- [The hardest AQA Physics questions](https://www.physicsaleveltutor.com/hardest-questions/)
+- [Calculations and maths skills](https://www.physicsaleveltutor.com/maths-skills/): Every AQA Physics past-paper question that uses one of the mathematical skills in the specification (MS 0.1 to MS 4.7): units, standard form, significant figures, rearranging equations, logs, graphs, gradients and areas, with how each skill is examined.
+- [Revision planner](https://www.physicsaleveltutor.com/planner/): Build a week-by-week revision plan to AQA Physics Paper 1 from the topics you still need to work on, weakest first and revisited, with links to the questions, flashcards and practice for each; printable.
+- [Required practicals](https://www.physicsaleveltutor.com/required-practicals/): The twelve AQA A-level Physics required practicals (RP1 to RP12): what each involves, what the written papers ask about it, and every past-paper question tagged to it, with mark schemes. Plus the planning, uncertainty and evaluation questions.
+- [Six-mark extended response questions](https://www.physicsaleveltutor.com/six-mark-questions/): All the six-mark extended response questions set on AQA Physics since 2016, grouped by topic, with a timed practice tool that reveals the mark scheme's levels and indicative content.
+- [Every paper, question by question](https://www.physicsaleveltutor.com/timeline/)
+- [Question of the day](https://www.physicsaleveltutor.com/today/): One real AQA A-level Physics past-paper question every day, with the mark scheme and the examiner's comment. Same question for everyone, changes at midnight.
+- [What came up: June 2025](https://www.physicsaleveltutor.com/what-came-up/): Question-by-question summary of the June 2025 AQA Physics papers: topics, marks and question types.
+
+## Eduqas A-level Physics
+
+- [Questions by topic](https://www.physicsaleveltutor.com/eduqas/questions/): Every Eduqas Physics past-paper question since 2016 sorted into 31 topics, from basic physics to the Component 3 options, each with mark schemes and examiners' comments.
+- [Eduqas A-level Physics past papers](https://www.physicsaleveltutor.com/eduqas/past-papers/): Every Eduqas A-level and AS Physics component since 2016 with a question-by-question table of topics, marks and question types, mark schemes and examiners' comments.
+- [Practice](https://www.physicsaleveltutor.com/eduqas/practice/): Pick topics and question types, work through real Eduqas past-paper questions one at a time, and mark yourself against the mark scheme. Scores by topic are saved in your browser.
+- [Mini-mock builder](https://www.physicsaleveltutor.com/eduqas/mock/): Build a timed mini-mock from real Eduqas Physics past-paper questions in the shape of Component 1, 2 or 3 with your option (or the AS components): whole structured questions or a full paper. Play it on screen or print it with the mark schemes.
+- [Specification checklist](https://www.physicsaleveltutor.com/eduqas/specification/): All 316 content statements of the Eduqas A-level Physics specification (A420QS), including the specified practicals and the four options, as a tickable checklist with the AS content marked and links to the past-paper questions for each topic.
+- [What comes up, paper by paper](https://www.physicsaleveltutor.com/eduqas/analysis/)
+- [The Eduqas Data Booklet: what is given, and what to learn](https://www.physicsaleveltutor.com/eduqas/data-booklet/): What is in the Eduqas A-level Physics Data Booklet (values and conversions, every equation by component, the four options and the maths information) and what is not in it and has to be learnt.
+- [Exam dates: Summer 2027](https://www.physicsaleveltutor.com/eduqas/exam-dates/): Component 1, 2 and 3 dates for Eduqas A-level Physics in Summer 2027, from Eduqas's timetable, with a countdown to Paper 1.
+- [Flashcards](https://www.physicsaleveltutor.com/eduqas/flashcards/): Free flashcards for Eduqas A-level Physics: the key terms and definitions for each topic, with the examiners' notes on how each is asked, spaced repetition saved in your browser, and a define-it drill from real definition questions.
+- [Grade boundaries and grade calculator](https://www.physicsaleveltutor.com/eduqas/grade-boundaries/): Every Eduqas A-level Physics (A420QS) overall grade boundary since 2022, with a calculator that turns your three component marks into a total out of 320, a grade and the marks you need for the next one.
+- [The hardest Eduqas Physics questions](https://www.physicsaleveltutor.com/eduqas/hardest-questions/)
+- [Calculations and maths skills](https://www.physicsaleveltutor.com/eduqas/maths-skills/): Every Eduqas Physics past-paper question that tests units, algebra, graphs, uncertainties or trigonometry, with how each is examined, plus every calculation and show that question.
+- [Revision planner](https://www.physicsaleveltutor.com/eduqas/planner/): Build a week-by-week revision plan to Eduqas Physics Component 1 from the topics you still need to work on, weakest first and revisited, with links to the questions, flashcards and practice for each; printable.
+- [Six-mark QER questions](https://www.physicsaleveltutor.com/eduqas/six-mark-questions/): All the six-mark quality of extended response (QER) questions set on Eduqas Physics since 2016, grouped by topic, with a timed practice tool that reveals the mark scheme's bands and indicative content.
+- [Specified practicals](https://www.physicsaleveltutor.com/eduqas/specified-practicals/): The 26 Eduqas A-level Physics specified practicals: what each involves, what the written papers ask about it, and every past-paper question on it, with mark schemes. Plus the other practical-skills questions.
+- [Every paper, question by question](https://www.physicsaleveltutor.com/eduqas/timeline/)
+- [Question of the day](https://www.physicsaleveltutor.com/eduqas/today/): One real Eduqas A-level Physics past-paper question every day, with the mark scheme and the examiner's comment. Same question for everyone, changes at midnight.
+- [What came up: June 2025](https://www.physicsaleveltutor.com/eduqas/what-came-up/): Question-by-question summary of the June 2025 Eduqas Physics papers: topics, marks and question types.
+
+## OCR A-level Physics A
+
+- [Questions by topic](https://www.physicsaleveltutor.com/ocr/questions/): Every OCR Physics past-paper question since 2016 sorted into 45 topics, from practical skills to medical imaging, each with mark schemes and examiners' comments.
+- [OCR A-level Physics A past papers](https://www.physicsaleveltutor.com/ocr/past-papers/): Every OCR A-level and AS Physics A paper since 2016 with a question-by-question table of topics, marks and question types, mark schemes and examiners' comments.
+- [Practice](https://www.physicsaleveltutor.com/ocr/practice/): Pick topics and question types, work through real OCR past-paper questions one at a time, with instant marking for multiple choice and self-marking against the mark scheme for the rest. Scores by topic are saved in your browser.
+- [Mini-mock builder](https://www.physicsaleveltutor.com/ocr/mock/): Build a timed mini-mock from real OCR Physics past-paper questions in the shape of Paper 1, 2 or 3 (or the AS papers): the multiple-choice section, whole structured questions, or a full paper. Play it on screen or print it with the mark schemes.
+- [Specification checklist](https://www.physicsaleveltutor.com/ocr/specification/): All 421 learning outcomes of the OCR A-level Physics A specification (H556) as a tickable checklist, Module 1 to Module 6, with the AS content marked and links to the past-paper questions for each topic.
+- [What comes up, paper by paper](https://www.physicsaleveltutor.com/ocr/analysis/)
+- [The OCR data booklet: what is given, and what to learn](https://www.physicsaleveltutor.com/ocr/data-booklet/): What is in OCR's Data, Formulae and Relationships Booklet for A-level Physics A (constants, conversion factors, maths and every equation by module) and what is not in it and has to be learnt.
+- [Exam dates: Summer 2027](https://www.physicsaleveltutor.com/ocr/exam-dates/): Paper 1, 2 and 3 dates for OCR A-level Physics A in Summer 2027, from OCR's timetable, with a countdown to Paper 1.
+- [Flashcards](https://www.physicsaleveltutor.com/ocr/flashcards/): Free flashcards for OCR A-level Physics A: the key terms and definitions for each topic, with the examiners' notes on how each is asked, spaced repetition saved in your browser, and a define-it drill from real definition questions.
+- [Grade boundaries and grade calculator](https://www.physicsaleveltutor.com/ocr/grade-boundaries/): Every OCR A-level Physics (H556) overall grade boundary since 2022, with a calculator that turns your three paper marks into a total out of 270, a grade and the marks you need for the next one.
+- [The hardest OCR Physics questions](https://www.physicsaleveltutor.com/ocr/hardest-questions/)
+- [Calculations and maths skills](https://www.physicsaleveltutor.com/ocr/maths-skills/): Every OCR Physics past-paper question that uses one of the mathematical skills in the specification (M0.1 to M4.7): units, standard form, significant figures, rearranging equations, logs, graphs, gradients and areas, with how each skill is examined.
+- [PAG practicals](https://www.physicsaleveltutor.com/ocr/pag-practicals/): The OCR A-level Physics A practical activity groups (PAG1 to PAG12): what each covers, what the written papers ask about it, and every past-paper question tagged to it, with mark schemes. Plus the planning, uncertainty and evaluation questions.
+- [Revision planner](https://www.physicsaleveltutor.com/ocr/planner/): Build a week-by-week revision plan to OCR Physics Paper 1 from the topics you still need to work on, weakest first and revisited, with links to the questions, flashcards and practice for each; printable.
+- [Six-mark level of response questions](https://www.physicsaleveltutor.com/ocr/six-mark-questions/): All the six-mark level of response (LoR) questions set on OCR Physics A since 2016, grouped by topic, with a timed practice tool that reveals the mark scheme's levels and indicative content.
+- [Every paper, question by question](https://www.physicsaleveltutor.com/ocr/timeline/)
+- [Question of the day](https://www.physicsaleveltutor.com/ocr/today/): One real OCR A-level Physics A past-paper question every day, with the mark scheme and the examiner's comment. Same question for everyone, changes at midnight.
+- [What came up: June 2025](https://www.physicsaleveltutor.com/ocr/what-came-up/): Question-by-question summary of the June 2025 OCR Physics papers: topics, marks and question types.
+
+## About
+
+- [About this site](https://www.physicsaleveltutor.com/about/)
+- [Sitemap](https://www.physicsaleveltutor.com/sitemap-index.xml)
+
+## Optional
+
+Every topic page: the past-paper questions on that topic with mark schemes and examiners' comments.
+
+- [AQA A-level Physics: Atomic structure and stable nuclei](https://www.physicsaleveltutor.com/questions/atomic-structure-and-stable-nuclei/)
+- [AQA A-level Physics: Capacitance and capacitor charge and discharge](https://www.physicsaleveltutor.com/questions/capacitors/)
+- [AQA A-level Physics: Circuits and potential dividers](https://www.physicsaleveltutor.com/questions/circuits-and-potential-dividers/)
+- [AQA A-level Physics: Circular motion](https://www.physicsaleveltutor.com/questions/circular-motion/)
+- [AQA A-level Physics: Classification of particles, quarks and conservation laws](https://www.physicsaleveltutor.com/questions/classification-of-particles-and-quarks/)
+- [AQA A-level Physics: Classification of stars and the HR diagram](https://www.physicsaleveltutor.com/questions/classification-of-stars/)
+- [AQA A-level Physics: Cosmology: Doppler effect, Hubble's law, quasars and exoplanets](https://www.physicsaleveltutor.com/questions/cosmology/)
+- [AQA A-level Physics: Current, potential difference, I-V characteristics and resistivity](https://www.physicsaleveltutor.com/questions/current-voltage-and-resistivity/)
+- [AQA A-level Physics: Data communication systems and modulation](https://www.physicsaleveltutor.com/questions/data-communication/)
+- [AQA A-level Physics: Digital signal processing: logic, sequential circuits and astables](https://www.physicsaleveltutor.com/questions/digital-electronics/)
+- [AQA A-level Physics: The discovery of the electron](https://www.physicsaleveltutor.com/questions/discovery-of-the-electron/)
+- [AQA A-level Physics: Electric fields and electric potential](https://www.physicsaleveltutor.com/questions/electric-fields/)
+- [AQA A-level Physics: Electromagnetic induction, alternating currents and transformers](https://www.physicsaleveltutor.com/questions/electromagnetic-induction/)
+- [AQA A-level Physics: Electromotive force and internal resistance](https://www.physicsaleveltutor.com/questions/emf-and-internal-resistance/)
+- [AQA A-level Physics: Excitation, energy levels and wave-particle duality](https://www.physicsaleveltutor.com/questions/energy-levels-and-wave-particle-duality/)
+- [AQA A-level Physics: Physics of the eye, the ear and the ECG](https://www.physicsaleveltutor.com/questions/eye-ear-and-ecg/)
+- [AQA A-level Physics: Gravitational fields and orbits](https://www.physicsaleveltutor.com/questions/gravitational-fields/)
+- [AQA A-level Physics: Interference, diffraction and the diffraction grating](https://www.physicsaleveltutor.com/questions/interference-and-diffraction/)
+- [AQA A-level Physics: Molecular kinetic theory](https://www.physicsaleveltutor.com/questions/kinetic-theory/)
+- [AQA A-level Physics: Magnetic flux density and moving charges in a magnetic field](https://www.physicsaleveltutor.com/questions/magnetic-fields/)
+- [AQA A-level Physics: Mass and energy, binding energy, fission and safety](https://www.physicsaleveltutor.com/questions/mass-energy-and-fission/)
+- [AQA A-level Physics: Materials, stress, strain and the Young modulus](https://www.physicsaleveltutor.com/questions/materials-and-young-modulus/)
+- [AQA A-level Physics: Measurements, units and uncertainties](https://www.physicsaleveltutor.com/questions/measurements-and-uncertainties/)
+- [AQA A-level Physics: Medical imaging: ultrasound, X-rays, CT, MRI and radionuclides](https://www.physicsaleveltutor.com/questions/medical-imaging/)
+- [AQA A-level Physics: Motion along a straight line and projectile motion](https://www.physicsaleveltutor.com/questions/motion-and-projectiles/)
+- [AQA A-level Physics: Newton's laws of motion and momentum](https://www.physicsaleveltutor.com/questions/newtons-laws-and-momentum/)
+- [AQA A-level Physics: Nuclear radius](https://www.physicsaleveltutor.com/questions/nuclear-radius/)
+- [AQA A-level Physics: Filters and operational amplifiers](https://www.physicsaleveltutor.com/questions/operational-amplifiers/)
+- [AQA A-level Physics: Particles, antiparticles and particle interactions](https://www.physicsaleveltutor.com/questions/particles-antiparticles-and-interactions/)
+- [AQA A-level Physics: The photoelectric effect](https://www.physicsaleveltutor.com/questions/photoelectric-effect/)
+- [AQA A-level Physics: Progressive waves, longitudinal and transverse waves](https://www.physicsaleveltutor.com/questions/progressive-waves-and-polarisation/)
+- [AQA A-level Physics: Radioactive decay, half-life and nuclear instability](https://www.physicsaleveltutor.com/questions/radioactive-decay/)
+- [AQA A-level Physics: Refraction, total internal reflection and optical fibres](https://www.physicsaleveltutor.com/questions/refraction-and-optical-fibres/)
+- [AQA A-level Physics: Rotational dynamics](https://www.physicsaleveltutor.com/questions/rotational-dynamics/)
+- [AQA A-level Physics: Rutherford scattering, alpha, beta and gamma radiation](https://www.physicsaleveltutor.com/questions/rutherford-scattering-and-radiation/)
+- [AQA A-level Physics: Semiconductor devices, analogue and digital signals](https://www.physicsaleveltutor.com/questions/semiconductor-devices-and-signals/)
+- [AQA A-level Physics: Simple harmonic motion, forced vibrations and resonance](https://www.physicsaleveltutor.com/questions/simple-harmonic-motion/)
+- [AQA A-level Physics: Special relativity](https://www.physicsaleveltutor.com/questions/special-relativity/)
+- [AQA A-level Physics: Superposition and stationary waves](https://www.physicsaleveltutor.com/questions/stationary-waves/)
+- [AQA A-level Physics: Telescopes](https://www.physicsaleveltutor.com/questions/telescopes/)
+- [AQA A-level Physics: Thermal energy transfer and ideal gases](https://www.physicsaleveltutor.com/questions/thermal-energy-and-ideal-gases/)
+- [AQA A-level Physics: Thermodynamics and engines](https://www.physicsaleveltutor.com/questions/thermodynamics-and-engines/)
+- [AQA A-level Physics: Scalars, vectors and moments](https://www.physicsaleveltutor.com/questions/vectors-and-moments/)
+- [AQA A-level Physics: Wave-particle duality: from Newton to electron microscopes](https://www.physicsaleveltutor.com/questions/wave-particle-duality-history/)
+- [AQA A-level Physics: Work, energy, power and conservation of energy](https://www.physicsaleveltutor.com/questions/work-energy-and-power/)
+- [Eduqas A-level Physics: Alternating currents](https://www.physicsaleveltutor.com/eduqas/questions/alternating-currents/)
+- [Eduqas A-level Physics: Basic physics: units, vectors and moments](https://www.physicsaleveltutor.com/eduqas/questions/basic-physics/)
+- [Eduqas A-level Physics: Capacitance](https://www.physicsaleveltutor.com/eduqas/questions/capacitance/)
+- [Eduqas A-level Physics: Circular motion](https://www.physicsaleveltutor.com/eduqas/questions/circular-motion/)
+- [Eduqas A-level Physics: Comprehension: the Component 1 article questions](https://www.physicsaleveltutor.com/eduqas/questions/comprehension/)
+- [Eduqas A-level Physics: Conduction of electricity](https://www.physicsaleveltutor.com/eduqas/questions/conduction-of-electricity/)
+- [Eduqas A-level Physics: d.c. circuits](https://www.physicsaleveltutor.com/eduqas/questions/dc-circuits/)
+- [Eduqas A-level Physics: Dynamics: forces and momentum](https://www.physicsaleveltutor.com/eduqas/questions/dynamics/)
+- [Eduqas A-level Physics: Electromagnetic induction](https://www.physicsaleveltutor.com/eduqas/questions/electromagnetic-induction/)
+- [Eduqas A-level Physics: Electrostatic and gravitational fields of force](https://www.physicsaleveltutor.com/eduqas/questions/electrostatic-and-gravitational-fields/)
+- [Eduqas A-level Physics: Energy and the environment](https://www.physicsaleveltutor.com/eduqas/questions/energy-and-the-environment/)
+- [Eduqas A-level Physics: Energy concepts](https://www.physicsaleveltutor.com/eduqas/questions/energy-concepts/)
+- [Eduqas A-level Physics: Kinematics](https://www.physicsaleveltutor.com/eduqas/questions/kinematics/)
+- [Eduqas A-level Physics: Kinetic theory](https://www.physicsaleveltutor.com/eduqas/questions/kinetic-theory/)
+- [Eduqas A-level Physics: Lasers](https://www.physicsaleveltutor.com/eduqas/questions/lasers/)
+- [Eduqas A-level Physics: Magnetic fields](https://www.physicsaleveltutor.com/eduqas/questions/magnetic-fields/)
+- [Eduqas A-level Physics: Medical physics](https://www.physicsaleveltutor.com/eduqas/questions/medical-physics/)
+- [Eduqas A-level Physics: The nature of waves](https://www.physicsaleveltutor.com/eduqas/questions/nature-of-waves/)
+- [Eduqas A-level Physics: Nuclear decay](https://www.physicsaleveltutor.com/eduqas/questions/nuclear-decay/)
+- [Eduqas A-level Physics: Nuclear energy](https://www.physicsaleveltutor.com/eduqas/questions/nuclear-energy/)
+- [Eduqas A-level Physics: Orbits and the wider universe](https://www.physicsaleveltutor.com/eduqas/questions/orbits-and-the-wider-universe/)
+- [Eduqas A-level Physics: Particles and nuclear structure](https://www.physicsaleveltutor.com/eduqas/questions/particles-and-nuclear-structure/)
+- [Eduqas A-level Physics: Photons](https://www.physicsaleveltutor.com/eduqas/questions/photons/)
+- [Eduqas A-level Physics: The physics of sports](https://www.physicsaleveltutor.com/eduqas/questions/physics-of-sports/)
+- [Eduqas A-level Physics: Using radiation to investigate stars](https://www.physicsaleveltutor.com/eduqas/questions/radiation-and-stars/)
+- [Eduqas A-level Physics: Refraction of light](https://www.physicsaleveltutor.com/eduqas/questions/refraction-of-light/)
+- [Eduqas A-level Physics: Resistance](https://www.physicsaleveltutor.com/eduqas/questions/resistance/)
+- [Eduqas A-level Physics: Solids under stress](https://www.physicsaleveltutor.com/eduqas/questions/solids-under-stress/)
+- [Eduqas A-level Physics: Thermal physics](https://www.physicsaleveltutor.com/eduqas/questions/thermal-physics/)
+- [Eduqas A-level Physics: Vibrations: simple harmonic motion](https://www.physicsaleveltutor.com/eduqas/questions/vibrations/)
+- [Eduqas A-level Physics: Wave properties: diffraction, interference and stationary waves](https://www.physicsaleveltutor.com/eduqas/questions/wave-properties/)
+- [OCR A-level Physics A: Capacitors: energy, charging and discharging](https://www.physicsaleveltutor.com/ocr/questions/capacitors/)
+- [OCR A-level Physics A: Charge, current and mean drift velocity](https://www.physicsaleveltutor.com/ocr/questions/charge-and-current/)
+- [OCR A-level Physics A: Circular motion and centripetal force](https://www.physicsaleveltutor.com/ocr/questions/circular-motion/)
+- [OCR A-level Physics A: Collisions: conservation of momentum](https://www.physicsaleveltutor.com/ocr/questions/collisions/)
+- [OCR A-level Physics A: Cosmology: parallax, the Doppler effect, Hubble's law and the Big Bang](https://www.physicsaleveltutor.com/ocr/questions/cosmology/)
+- [OCR A-level Physics A: Density, pressure and upthrust](https://www.physicsaleveltutor.com/ocr/questions/density-and-pressure/)
+- [OCR A-level Physics A: Dynamics, drag and terminal velocity](https://www.physicsaleveltutor.com/ocr/questions/dynamics-and-terminal-velocity/)
+- [OCR A-level Physics A: Electric fields, Coulomb's law and electric potential](https://www.physicsaleveltutor.com/ocr/questions/electric-fields/)
+- [OCR A-level Physics A: Electrical power and energy](https://www.physicsaleveltutor.com/ocr/questions/electrical-power/)
+- [OCR A-level Physics A: Electromagnetism: Faraday's law, Lenz's law and transformers](https://www.physicsaleveltutor.com/ocr/questions/electromagnetic-induction/)
+- [OCR A-level Physics A: Electromagnetic waves, polarisation and refraction](https://www.physicsaleveltutor.com/ocr/questions/electromagnetic-waves-and-refraction/)
+- [OCR A-level Physics A: E.m.f., p.d., resistance and I–V characteristics](https://www.physicsaleveltutor.com/ocr/questions/emf-pd-and-resistance/)
+- [OCR A-level Physics A: Equilibrium: moments, couples and centre of mass](https://www.physicsaleveltutor.com/ocr/questions/equilibrium-and-moments/)
+- [OCR A-level Physics A: Gravitational fields, Newton's law of gravitation and gravitational potential](https://www.physicsaleveltutor.com/ocr/questions/gravitational-fields/)
+- [OCR A-level Physics A: Ideal gases and the kinetic theory](https://www.physicsaleveltutor.com/ocr/questions/ideal-gases/)
+- [OCR A-level Physics A: Internal resistance and e.m.f.](https://www.physicsaleveltutor.com/ocr/questions/internal-resistance/)
+- [OCR A-level Physics A: Kinematics: displacement, velocity and motion graphs](https://www.physicsaleveltutor.com/ocr/questions/kinematics/)
+- [OCR A-level Physics A: Linear motion: the suvat equations and free fall](https://www.physicsaleveltutor.com/ocr/questions/linear-motion/)
+- [OCR A-level Physics A: Magnetic fields and the motion of charged particles](https://www.physicsaleveltutor.com/ocr/questions/magnetic-fields/)
+- [OCR A-level Physics A: Mechanical properties of matter: stress, strain and the Young modulus](https://www.physicsaleveltutor.com/ocr/questions/materials-and-young-modulus/)
+- [OCR A-level Physics A: Measurements and uncertainties](https://www.physicsaleveltutor.com/ocr/questions/measurements-and-uncertainties/)
+- [OCR A-level Physics A: Medical imaging: X-rays, CAT scans, PET, the gamma camera and ultrasound](https://www.physicsaleveltutor.com/ocr/questions/medical-imaging/)
+- [OCR A-level Physics A: Newton's laws of motion and momentum](https://www.physicsaleveltutor.com/ocr/questions/newtons-laws-and-momentum/)
+- [OCR A-level Physics A: The nuclear atom and fundamental particles](https://www.physicsaleveltutor.com/ocr/questions/nuclear-atom-and-particles/)
+- [OCR A-level Physics A: Mass–energy, binding energy, fission and fusion](https://www.physicsaleveltutor.com/ocr/questions/nuclear-fission-and-fusion/)
+- [OCR A-level Physics A: The photoelectric effect](https://www.physicsaleveltutor.com/ocr/questions/photoelectric-effect/)
+- [OCR A-level Physics A: Photons and the Planck constant](https://www.physicsaleveltutor.com/ocr/questions/photons/)
+- [OCR A-level Physics A: Planetary motion: Kepler's laws and satellites](https://www.physicsaleveltutor.com/ocr/questions/planetary-motion/)
+- [OCR A-level Physics A: Potential dividers](https://www.physicsaleveltutor.com/ocr/questions/potential-dividers/)
+- [OCR A-level Physics A: Practical skills: planning, analysis and evaluation](https://www.physicsaleveltutor.com/ocr/questions/practical-skills/)
+- [OCR A-level Physics A: Projectile motion](https://www.physicsaleveltutor.com/ocr/questions/projectile-motion/)
+- [OCR A-level Physics A: Physical quantities and S.I. units](https://www.physicsaleveltutor.com/ocr/questions/quantities-and-units/)
+- [OCR A-level Physics A: Radioactivity: decay, half-life and activity](https://www.physicsaleveltutor.com/ocr/questions/radioactivity/)
+- [OCR A-level Physics A: Resistivity](https://www.physicsaleveltutor.com/ocr/questions/resistivity/)
+- [OCR A-level Physics A: Scalars and vectors](https://www.physicsaleveltutor.com/ocr/questions/scalars-and-vectors/)
+- [OCR A-level Physics A: Series and parallel circuits: Kirchhoff's laws](https://www.physicsaleveltutor.com/ocr/questions/series-and-parallel-circuits/)
+- [OCR A-level Physics A: Simple harmonic motion, damping and resonance](https://www.physicsaleveltutor.com/ocr/questions/simple-harmonic-motion/)
+- [OCR A-level Physics A: Springs and Hooke's law](https://www.physicsaleveltutor.com/ocr/questions/springs/)
+- [OCR A-level Physics A: Stars: stellar evolution, energy levels, spectra, Wien's law and Stefan's law](https://www.physicsaleveltutor.com/ocr/questions/stars/)
+- [OCR A-level Physics A: Stationary waves](https://www.physicsaleveltutor.com/ocr/questions/stationary-waves/)
+- [OCR A-level Physics A: Superposition, interference and the double slit](https://www.physicsaleveltutor.com/ocr/questions/superposition-and-interference/)
+- [OCR A-level Physics A: Thermal physics: temperature, internal energy and specific heat capacity](https://www.physicsaleveltutor.com/ocr/questions/thermal-physics/)
+- [OCR A-level Physics A: Wave motion: progressive waves, the wave equation and intensity](https://www.physicsaleveltutor.com/ocr/questions/wave-motion/)
+- [OCR A-level Physics A: Wave–particle duality and the de Broglie equation](https://www.physicsaleveltutor.com/ocr/questions/wave-particle-duality/)
+- [OCR A-level Physics A: Work, energy and power](https://www.physicsaleveltutor.com/ocr/questions/work-energy-and-power/)
